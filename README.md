@@ -102,7 +102,7 @@ The pin [must be masked](https://react-bootstrap.netlify.app/docs/forms/form-con
 
 *Before* performing the API call you should handle the below cases *in the following order*. If one of the cases is not met, you do not have to check the following cases until the user tries to login again...
   1. If the user does not enter a username or pin, display an `alert` saying "You must provide both a username and pin!"
-  2. If the pin is not exactly 7-digits, inform the user "Your pin is a 7-digit number!". You can use the regex `/^\d{7}$/` to test this.
+  2. If the pin is not exactly 7-digits, inform the user "Your pin must be a 7-digit number!". You can use the regex `/^\d{7}$/` to test this.
 
 *After* receiving a response from the API, you should handle the following case...
   1. If the username or pin is incorrect, display an `alert` saying "Incorrect username or pin!"
